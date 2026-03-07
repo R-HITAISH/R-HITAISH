@@ -19,5 +19,5 @@ I am a software developer focused on building robust applications, exploring Dev
 * Exploring modern DevOps pipelines, continuous integration, and deployment strategies.
 
 ### 📫 Let's Connect
-* **LinkedIn:** https://www.linkedin.com/in/r-hitaish
+* **LinkedIn:** [https://www.linkedin.com/in/r-hitaish](https://www.linkedin.com/in/r-hitaish](https://www.google.com/search?q=https://www.linkedin.com/in/r-hitaish))
 * **Email:** hithuhitaish@gmail.com
